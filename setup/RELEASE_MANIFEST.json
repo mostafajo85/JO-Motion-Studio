@@ -1,0 +1,68 @@
+{
+  "manifestVersion": 1,
+  "product": "JO Motion Studio",
+  "release": "1.3.0",
+  "releaseDate": "2026-12-12",
+  "source": {
+    "configured": true,
+    "method": "github",
+    "archiveUrl": "https://github.com/mostafajo85/JO-Motion-Studio/releases/download/v1.3.0/JO-Motion-Studio-Payload-v1.3.0.zip",
+    "googleDriveFileId": null,
+    "githubRepo": "mostafajo85/JO-Motion-Studio",
+    "githubTag": "v1.3.0",
+    "releasePage": null,
+    "maintainerNote": "Set with maintainer/configure_release.py. Never guessed by an assistant."
+  },
+  "remoteManifestUrl": null,
+  "archive": {
+    "file": "JO-Motion-Studio-Payload-v1.3.0.zip",
+    "topFolder": "JO-Motion-Studio-Payload-v1.3.0",
+    "sha256": "76cd7fcdf401585be44e119226d48357b77836d833fc556cc6540bed708dd4c4",
+    "bytes": 10012116
+  },
+  "packages": [
+    {
+      "name": "starter-kit",
+      "version": "1.1.2",
+      "file": "packages/JO-Motion-Studio-Starter-Kit-v1.1.2.zip",
+      "sha256": "28169b158a2f80ce0175ea71e6ea3729577abdc574164268005aa2c8d988f3b9",
+      "topFolder": "JO-Motion-Studio-Starter-Kit-v1.1.2",
+      "lockHash": "79de0b4ae4e1f40f70a6240a2faa01a9634c541086e7542e0aed0acb14e18e20"
+    },
+    {
+      "name": "skill",
+      "id": "jo-motion-studio",
+      "version": "1.0.2",
+      "file": "packages/JO-Motion-Studio-Skill-v1.0.2.zip",
+      "sha256": "c11acc980eac15519c1fda25e88c1bf454101bd1bec1a4cd1d5387d289cf0d53",
+      "topFolder": "jo-motion-studio"
+    },
+    {
+      "name": "production-master-prompt",
+      "version": "V1.3",
+      "file": "02_Production_Master_Prompt_V1.3.md",
+      "sha256": "c1c4cd25d540d025edf2e765cf33c7d349242a43360ac0c1b8ea924a37ef972b"
+    }
+  ],
+  "requirements": {
+    "hermes": "installed and working",
+    "node": ">=22.19.0",
+    "hyperframes": "0.10.36 (npm package 'hyperframes')",
+    "ffmpeg": "ffmpeg + ffprobe",
+    "network": "required for setup downloads and during renders (GSAP/Three.js CDN)",
+    "optional": {
+      "python": "3.11 venv with scripts/requirements-music.txt",
+      "whisper": "whisper.cpp CLI + multilingual ggml model (small/medium)"
+    }
+  },
+  "platforms": {
+    "windows-10-11-x64": "documented; EXISTING (Kit 1.1.0); CLEAN not tested",
+    "macos": "documented; NONE",
+    "linux-x64": "documented; STATIC",
+    "wsl2": "treated as Linux; NONE"
+  },
+  "officialSkillSources": {
+    "hyperframes": "https://github.com/heygen-com/hyperframes",
+    "gsap": "https://github.com/greensock/gsap-skills"
+  }
+}

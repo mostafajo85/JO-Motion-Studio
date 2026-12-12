@@ -1,0 +1,186 @@
+{
+  "payloadSha256": "76cd7fcdf401585be44e119226d48357b77836d833fc556cc6540bed708dd4c4",
+  "kitSha256": "28169b158a2f80ce0175ea71e6ea3729577abdc574164268005aa2c8d988f3b9",
+  "skillSha256": "c11acc980eac15519c1fda25e88c1bf454101bd1bec1a4cd1d5387d289cf0d53",
+  "lockHash": "79de0b4ae4e1f40f70a6240a2faa01a9634c541086e7542e0aed0acb14e18e20",
+  "checks": [
+    {
+      "check": "embedded manifest == public manifest",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "payload SHA-256 matches manifest",
+      "status": "pass",
+      "detail": "76cd7fcdf401585be44e119226d48357b77836d833fc556cc6540bed708dd4c4"
+    },
+    {
+      "check": "payload size matches manifest",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "source unconfigured and no URL invented",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "payload has a single safe top folder",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup prompt is not inside the payload (no circular hash)",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "payload SHA256SUMS all match",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "every payload file is listed in SHA256SUMS",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inner package hash: starter-kit",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inner package hash: skill",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inner package hash: production-master-prompt",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "kit lock hash matches manifest",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "kit files match their lock",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "kit version 1.1.2",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "skill version 1.0.2",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "skill targets kit 1.1.2 hash + lock",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "production prompt targets kit and skill hashes",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "production prompt references Setup V1.3 only",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "no stale version refs in Setup",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "no stale version refs in Production",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "no stale version refs in Skill",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "env-check present in kit",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "env-check used by Setup, Skill and Production",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "no hardcoded 'python' command in kit code",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "kit env vars declared by skill (except optional JO_CHROME)",
+      "status": "pass",
+      "detail": [
+        "JO_AUDIO_PYTHON",
+        "JO_CHROME",
+        "JO_HF_CLI",
+        "JO_KIT_ROOT",
+        "JO_SKILLS",
+        "JO_WHISPER",
+        "JO_WHISPER_MODEL",
+        "JO_WHISPER_SIZE"
+      ]
+    },
+    {
+      "check": "Setup has Windows procedures",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup has macOS procedures",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup has Linux procedures",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup has stages S0..S10",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup forbids guessed URLs and disk searches",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "Setup recipe/package hashes are not hardcoded outside the manifest block",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "no private paths or developer hardware anywhere shipped",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "developer contexts only as EXAMPLE_*",
+      "status": "pass",
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "pass": 33,
+    "fail": 0
+  }
+}

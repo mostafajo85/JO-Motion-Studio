@@ -1,0 +1,13 @@
+JO Motion Studio
+Copyright 2026 Mostafa-JoOo
+
+Original code and documentation in this repository and its release packages are
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material included or adapted (details in licenses/ATTRIBUTION.md):
+- logo-3d-reveal adapts the HyperFrames registry item `extruded-logo`
+  (https://github.com/heygen-com/hyperframes), Apache License 2.0
+  (licenses/HyperFrames-LICENSE.txt).
+- Alexandria fonts: SIL Open Font License 1.1 (licenses/Alexandria-OFL.txt).
+- Geist Bold outline data: SIL Open Font License 1.1 (licenses/Geist-OFL.txt).
+GSAP and Three.js are loaded at render time and are not redistributed.

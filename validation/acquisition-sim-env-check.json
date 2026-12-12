@@ -1,0 +1,117 @@
+{
+  "tool": "env-check",
+  "kit": "1.1.2",
+  "generatedAt": "2026-12-12T14:30:43.745Z",
+  "platform": {
+    "os": "linux",
+    "arch": "x64",
+    "release": "6.18.44-fc-v1607",
+    "wsl": false,
+    "shellHint": "sh/bash/zsh"
+  },
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logicalCores": 2,
+    "ramBytes": 8413351936,
+    "gpu": "no NVIDIA GPU reported (nvidia-smi absent or none); CPU paths are used",
+    "disk": {
+      "path": "<target>",
+      "freeBytes": 63911940096
+    }
+  },
+  "environment": {
+    "JO_KIT_ROOT": "set",
+    "JO_HF_CLI": "unset",
+    "JO_SKILLS": "unset",
+    "JO_WHISPER": "unset",
+    "JO_WHISPER_MODEL": "unset",
+    "JO_WHISPER_SIZE": "unset",
+    "JO_AUDIO_PYTHON": "unset"
+  },
+  "checks": [
+    {
+      "id": "node",
+      "required": true,
+      "ok": true,
+      "value": "v22.23.5",
+      "need": ">=22.19.0"
+    },
+    {
+      "id": "ffmpeg",
+      "required": true,
+      "ok": true,
+      "value": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+    },
+    {
+      "id": "ffprobe",
+      "required": true,
+      "ok": true,
+      "value": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+    },
+    {
+      "id": "hyperframes-cli",
+      "required": true,
+      "ok": false,
+      "value": null,
+      "need": "0.10.36",
+      "source": "kit node_modules"
+    },
+    {
+      "id": "kit-integrity",
+      "required": true,
+      "ok": true,
+      "value": "ok",
+      "lockHash": "79de0b4ae4e1f40f70a6240a2faa01a9634c541086e7542e0aed0acb14e18e20"
+    },
+    {
+      "id": "jo-kit-root",
+      "required": true,
+      "ok": true,
+      "value": "matches this kit"
+    },
+    {
+      "id": "git",
+      "required": false,
+      "ok": true,
+      "value": "git version 2.43.0"
+    },
+    {
+      "id": "python",
+      "required": false,
+      "ok": true,
+      "value": "Python 3.13.18",
+      "source": "PATH"
+    },
+    {
+      "id": "librosa",
+      "required": false,
+      "ok": false,
+      "value": {
+        "python": "3.13.18",
+        "librosa": null,
+        "numpy": null,
+        "librosaAvailable": false,
+        "importIssue": "ModuleNotFoundError"
+      }
+    },
+    {
+      "id": "whisper",
+      "required": false,
+      "ok": false,
+      "source": "hyperframes-cache-fallback",
+      "value": null
+    },
+    {
+      "id": "whisper-model",
+      "required": false,
+      "ok": false,
+      "value": {
+        "size": "small",
+        "present": false,
+        "englishOnly": false
+      }
+    }
+  ],
+  "status": "fail",
+  "note": "Read-only probe. Optional checks failing only limit narration/music features. No paths or secrets are reported."
+}

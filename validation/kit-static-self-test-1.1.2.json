@@ -1,0 +1,274 @@
+{
+  "version": "1.1.1",
+  "mode": "static",
+  "status": "partial",
+  "lockHash": "79de0b4ae4e1f40f70a6240a2faa01a9634c541086e7542e0aed0acb14e18e20",
+  "notRun": [
+    "POSITIVE-01",
+    "NEGATIVE-04",
+    "NEGATIVE-05",
+    "NEGATIVE-19"
+  ],
+  "results": [
+    {
+      "id": "POSITIVE-01",
+      "expected": "pass",
+      "actual": "not_run",
+      "pass": null,
+      "runtime": true
+    },
+    {
+      "id": "DETERMINISM",
+      "expected": "byte-identical editable project",
+      "actual": true,
+      "files": 6,
+      "pass": true
+    },
+    {
+      "id": "NEGATIVE-01",
+      "expected": "mount",
+      "actual": [
+        "source-regeneration",
+        "mount",
+        "file-integrity",
+        "dependencies"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-01/qa.json"
+    },
+    {
+      "id": "NEGATIVE-02",
+      "expected": "html-injection",
+      "actual": [
+        "source-regeneration",
+        "html-injection",
+        "file-integrity",
+        "dependencies"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-02/qa.json"
+    },
+    {
+      "id": "NEGATIVE-03",
+      "expected": "variables",
+      "actual": [
+        "source-regeneration",
+        "variables",
+        "file-integrity",
+        "dependencies"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-03/qa.json"
+    },
+    {
+      "id": "NEGATIVE-04",
+      "expected": "contrast",
+      "actual": "not_run",
+      "pass": null,
+      "runtime": true
+    },
+    {
+      "id": "NEGATIVE-05",
+      "expected": "contrast",
+      "actual": "not_run",
+      "pass": null,
+      "runtime": true
+    },
+    {
+      "id": "NEGATIVE-06",
+      "expected": "recipe-integrity",
+      "actual": [
+        "recipe-integrity"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-06/integrity.json"
+    },
+    {
+      "id": "NEGATIVE-07",
+      "expected": "asset",
+      "actual": [
+        "asset",
+        "dependencies"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-07/qa.json"
+    },
+    {
+      "id": "NEGATIVE-08",
+      "expected": "input-schema",
+      "actual": [
+        "input-schema"
+      ],
+      "pass": true,
+      "evidence": "NEGATIVE-08/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-09",
+      "purpose": "Word-bound cue 1 s after its word must fail the tolerance",
+      "expected": "planned-audio=failed",
+      "actual": "failed",
+      "pass": true,
+      "evidence": "NEGATIVE-09/qa/qa.json"
+    },
+    {
+      "id": "NEGATIVE-10",
+      "purpose": "speechSeconds that contradicts the bound word is rejected",
+      "expected": "reject:timing",
+      "actual": "timing",
+      "pass": true,
+      "evidence": "NEGATIVE-10/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-11",
+      "purpose": "Word binding requires verified native word timing",
+      "expected": "reject:timing",
+      "actual": "timing",
+      "pass": true,
+      "evidence": "NEGATIVE-11/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-12",
+      "purpose": "Timing sidecar must belong to the narration bytes",
+      "expected": "reject:timing",
+      "actual": "timing",
+      "pass": true,
+      "evidence": "NEGATIVE-12/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-13",
+      "purpose": "Statistics without explicit label/value are rejected",
+      "expected": "reject:input-schema",
+      "actual": "input-schema",
+      "pass": true,
+      "evidence": "NEGATIVE-13/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-14",
+      "purpose": "Music analysis must belong to the audio bytes",
+      "expected": "reject:timing",
+      "actual": "timing",
+      "pass": true,
+      "evidence": "NEGATIVE-14/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-15",
+      "purpose": "Beat-bound event 1 s off fails",
+      "expected": "planned-audio=failed",
+      "actual": "failed",
+      "pass": true,
+      "evidence": "NEGATIVE-15/qa/qa.json"
+    },
+    {
+      "id": "NEGATIVE-16",
+      "purpose": "Editing a composition and rewriting project hashes is detected",
+      "expected": "source-regeneration=failed",
+      "actual": "failed",
+      "pass": true,
+      "evidence": "NEGATIVE-16/qa/qa.json"
+    },
+    {
+      "id": "NEGATIVE-17",
+      "purpose": "Clip with wrong resolution is rejected",
+      "expected": "reject:asset",
+      "actual": "asset",
+      "pass": true,
+      "evidence": "NEGATIVE-17/rejection.json"
+    },
+    {
+      "id": "NEGATIVE-18",
+      "purpose": "Replacing clip bytes after assembly is detected",
+      "expected": "clip-integrity=failed",
+      "actual": "failed",
+      "pass": true,
+      "evidence": "NEGATIVE-18/qa/qa.json"
+    },
+    {
+      "id": "NEGATIVE-19",
+      "expected": "hero",
+      "actual": "not_run",
+      "pass": null,
+      "runtime": true,
+      "purpose": "Visible tagline without the 3D mesh must fail hero"
+    },
+    {
+      "id": "NEGATIVE-20",
+      "purpose": "Clip frame count must equal scene duration",
+      "expected": "reject:asset",
+      "actual": "asset",
+      "pass": true,
+      "evidence": "NEGATIVE-20/rejection.json"
+    },
+    {
+      "id": "POSITIVE-02",
+      "purpose": "Word-bound cue on its word passes",
+      "expected": "planned-audio=verified",
+      "actual": "verified",
+      "pass": true,
+      "evidence": "POSITIVE-02/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-03",
+      "purpose": "Manual speechSeconds is limited",
+      "expected": "planned-audio=limited",
+      "actual": "limited",
+      "pass": true,
+      "evidence": "POSITIVE-03/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-04",
+      "purpose": "Segment binding is limited",
+      "expected": "planned-audio=limited",
+      "actual": "limited",
+      "pass": true,
+      "evidence": "POSITIVE-04/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-05",
+      "purpose": "Analysis-bound beat event passes",
+      "expected": "planned-audio=verified",
+      "actual": "verified",
+      "pass": true,
+      "evidence": "POSITIVE-05/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-06",
+      "purpose": "comparison-split in 16:9 is implemented but untested",
+      "expected": "format-qualification=limited",
+      "actual": "limited",
+      "pass": true,
+      "evidence": "POSITIVE-06/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-07",
+      "purpose": "Untested entrance variant is limited",
+      "expected": "entrance-variant=limited",
+      "actual": "limited",
+      "pass": true,
+      "evidence": "POSITIVE-07/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-08",
+      "purpose": "Hybrid recipe + clip assembles with verified clip identity",
+      "expected": "clip-integrity=verified",
+      "actual": "verified",
+      "pass": true,
+      "evidence": "POSITIVE-08/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-09",
+      "purpose": "Illustrative storyboards are flagged",
+      "expected": "production-content=limited",
+      "actual": "limited",
+      "pass": true,
+      "evidence": "POSITIVE-09/qa/qa.json"
+    },
+    {
+      "id": "POSITIVE-10",
+      "purpose": "Explicit content passes the content check",
+      "expected": "content-explicit=verified",
+      "actual": "verified",
+      "pass": true,
+      "evidence": "POSITIVE-10/qa/qa.json"
+    }
+  ]
+}
